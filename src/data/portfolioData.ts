@@ -5,7 +5,7 @@ export const ABOUT_DATA = {
   birthYear: "2004",
   subtitle: "Content Marketing | Digital Marketing",
   introText: `Mình định hướng phát triển trong lĩnh vực Content Marketing & Branding, nơi mình có thể kết hợp tư duy chiến lược, sáng tạo nội dung và storytelling để tạo ra giá trị cho thương hiệu.\n\nTrong quá trình học tập và trải nghiệm thực tế, mình đã tích lũy kiến thức về Marketing, Truyền thông tích hợp (IMC), Content Marketing và xây dựng thương hiệu. Đồng thời rèn luyện tư duy sáng tạo, khả năng triển khai ý tưởng và làm việc có mục tiêu.\n\nĐịnh hướng trở thành một Marketing Executive chuyên nghiệp — có khả năng kết nối tư duy chiến lược, sự sáng tạo và giá trị thương hiệu để tạo ra những giá trị bền vững.`,
-  portraitImage: "/src/assets/images/minh_anh_portrait_1786686525444.jpg",
+  portraitImage: "https://res.cloudinary.com/dwfwqv9p0/image/upload/v1786713730/726440524_2358795454646161_2868073614113225048_n_1_vzy2zj.jpg",
   lifestyleImage: "/src/assets/images/minh_anh_lifestyle_1786545492624.jpg",
   stats: [
     { label: "Chuyên ngành", value: "Truyền thông & Marketing" },

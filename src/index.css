@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-script {
+    font-family: 'Italianno', cursive;
+  }
+  .font-sans-body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #F8F5F0;
+  color: #2D2A26;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F2EDE4;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8BCAE;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A39382;
+}
+
+/* Editorial image card styling */
+.editorial-shadow {
+  box-shadow: 0 16px 36px -12px rgba(45, 42, 38, 0.08);
+}
+
+.editorial-border {
+  border: 1px solid rgba(180, 168, 153, 0.25);
+}
+
